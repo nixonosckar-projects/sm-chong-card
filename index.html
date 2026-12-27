@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#26282b">
+  <title>SM Chong — Vitco Technology</title>
+  <style>
+    :root{--ink:#26282b;--muted:#646a70;--cream:#f2f3f4;--paper:#fff;--green:#c8323b;--line:#dfe1e3}
+    .brand-logo{display:block;width:38px;height:38px;object-fit:cover;border-radius:9px;flex:none;box-shadow:0 2px 7px #20232822}.share-button{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:9px;background:#fff;padding:10px 13px;color:#41464b;font:inherit;font-size:12px;font-weight:700;cursor:pointer}.share-button:hover{background:#f1f2f3;border-color:#c7cacf}.share-button svg{width:16px;height:16px;color:#c8323b}
+    *{box-sizing:border-box} body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}.shell{max-width:1120px;margin:auto;padding:24px 34px 30px}.nav{display:flex;align-items:center;justify-content:space-between;margin-bottom:36px}.brand{display:flex;gap:11px;align-items:center;font-size:13px;font-weight:750;letter-spacing:.11em;text-transform:uppercase}.brandmark{width:34px;height:34px;border-radius:11px;background:var(--ink);color:var(--green);display:grid;place-items:center;font-size:15px}.navnote{font-size:12px;color:var(--muted);letter-spacing:.04em}
+    .hero{position:relative;overflow:hidden;background:var(--ink);color:#f8f7f0;border-radius:26px;min-height:490px;padding:62px 68px;display:grid;grid-template-columns:1.22fr .78fr;align-items:center;gap:28px}.hero:after{content:"";position:absolute;width:470px;height:470px;border:1px solid #ffffff14;border-radius:50%;right:-86px;top:-148px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff05;pointer-events:none}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#ff7278;font-size:11px;font-weight:750;letter-spacing:.19em;text-transform:uppercase}.eyebrow:before{content:"";height:1px;width:25px;background:#ff7278}h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(50px,7vw,82px);line-height:.98;letter-spacing:-.055em;margin:22px 0 18px}.role{color:#d2d4d6;font-size:16px;margin:0 0 13px}.intro{max-width:470px;color:#c0c3c6;font-size:14px;line-height:1.75;margin:0}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:29px}.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 19px;border-radius:8px;font-size:13px;font-weight:720;transition:transform .18s,background .18s}.button:hover{transform:translateY(-2px)}.primary{background:var(--green);color:#fff;border:0;cursor:pointer}.secondary{appearance:none;-webkit-appearance:none;background:transparent;color:#f8f7f0;border:1px solid #ffffff70;cursor:pointer}.secondary:hover{background:#ffffff12}.arrow{font-size:17px;line-height:10px}.portrait-wrap{position:relative;z-index:1;justify-self:center}.portrait{width:270px;aspect-ratio:4/4.6;background:linear-gradient(145deg,#f0f1f2,#aeb2b7);border-radius:140px 140px 25px 25px;display:grid;place-items:center;overflow:hidden;position:relative;border:1px solid #ffffff70}.portrait:before{content:"";position:absolute;width:150px;height:150px;border:1px solid #26282b3d;border-radius:50%;top:31px}.portrait:after{content:"";position:absolute;width:215px;height:140px;border:1px solid #26282b3d;border-radius:110px 110px 0 0;bottom:-31px}.portrait span{z-index:1;background:#26282b;color:#fff;border-radius:50%;width:78px;height:78px;display:grid;place-items:center;font:30px Georgia,serif}.portrait-label{position:absolute;bottom:-15px;right:-26px;color:#fff;background:var(--green);padding:12px 15px;border-radius:8px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:800}
+    .below{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:27px 30px}.kicker{margin:0 0 17px;font-size:10px;text-transform:uppercase;letter-spacing:.17em;color:#737980;font-weight:800}.card h2{font:400 25px Georgia,serif;letter-spacing:-.025em;margin:0 0 9px}.card p{font-size:13px;color:var(--muted);line-height:1.7;margin:0}.services{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.chip{font-size:11px;color:#454a50;border:1px solid var(--line);padding:8px 10px;border-radius:30px;background:#f8f8f8}.contact-list{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:15px}.contact-item{display:block;background:#f1f2f3;border-radius:10px;padding:12px 13px;min-width:0}.contact-item small{display:block;color:#686e74;text-transform:uppercase;letter-spacing:.11em;font-size:9px;font-weight:800;margin-bottom:5px}.contact-item span{font-size:12px;overflow-wrap:anywhere}.contact-item:hover{background:#e7e8e9}.bottom{display:flex;align-items:center;justify-content:space-between;margin:22px 4px 0;color:#737980;font-size:10px;letter-spacing:.04em}.company{color:var(--ink);font-weight:750}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,15px);background:var(--ink);color:white;padding:12px 18px;border-radius:9px;font-size:13px;opacity:0;transition:.2s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
+    .portrait:before,.portrait:after{display:none}.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 31%}
+    .contact-dialog{width:min(390px,calc(100% - 32px));border:1px solid var(--line);border-radius:18px;padding:26px;background:var(--paper);color:var(--ink);box-shadow:0 24px 80px #11182735}.contact-dialog::backdrop{background:#17191dcc;backdrop-filter:blur(3px)}.dialog-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:18px}.dialog-head h2{font:400 25px Georgia,serif;letter-spacing:-.025em;margin:0 0 5px}.dialog-head p{color:var(--muted);font-size:12px;line-height:1.5;margin:0}.dialog-close{appearance:none;background:#f0f1f2;border:0;border-radius:50%;width:34px;height:34px;color:var(--ink);font-size:20px;cursor:pointer;flex:none}.connect-options{display:grid;gap:10px}.connect-option{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:15px 16px;border:1px solid var(--line);border-radius:11px;background:#f5f6f7;font-size:13px;font-weight:700}.connect-option:hover{background:#eceeef;border-color:#c8323b}.connect-option small{display:block;color:var(--muted);font-size:11px;font-weight:450;margin-top:4px}.connect-option .linkedin-icon,.connect-option .email-icon{width:27px;height:27px;flex:none}.connect-option .connect-copy{flex:1}.connect-option span:last-child{font-size:18px;color:#c8323b}
+    .contact-icon{width:17px;height:17px;flex:none}
+    .contact-list{grid-template-columns:1fr;gap:9px;margin-top:16px}.contact-item{display:flex;align-items:center;gap:12px;background:#f1f2f3;border:1px solid transparent;border-radius:10px;padding:13px}.contact-item:last-child{border-bottom:1px solid transparent}.contact-item small{display:none}.contact-row-icon{width:18px;height:18px;flex:none;color:#747a80}.linkedin-row-icon{width:19px;height:19px;flex:none}.contact-item span,.contact-value{flex:1;min-width:0;overflow-wrap:anywhere}.contact-value{font-size:12px}.contact-item:hover{background:#e7e8e9;border-color:var(--line)}.contact-item.copy-row{appearance:none;-webkit-appearance:none;width:100%;font:inherit;color:var(--ink);text-align:left;cursor:pointer}.copy-symbol{width:17px;height:17px;flex:none;color:#747a80}.copy-row:hover .copy-symbol{color:#c8323b}.copy-row:focus-visible{outline:2px solid #c8323b;outline-offset:2px}
+    .hero{background-image:linear-gradient(90deg,rgba(38,40,43,.97) 0%,rgba(38,40,43,.88) 48%,rgba(38,40,43,.28) 100%),url("hero-network.svg");background-position:center;background-size:cover}
+    @media(max-width:700px){.hero{background-position:right center}}
+    @media(max-width:700px){.shell{padding:17px 15px 23px}.nav{margin-bottom:18px}.navnote{display:none}.hero{padding:39px 25px 31px;grid-template-columns:1fr;gap:27px;min-height:auto}.hero-copy{order:1}.portrait-wrap{order:0;justify-self:start;margin-left:5px}.portrait{width:112px;aspect-ratio:1;border-radius:50%}.portrait:before{width:65px;height:65px;top:11px}.portrait:after{width:95px;height:62px;bottom:-15px}.portrait span{width:42px;height:42px;font-size:17px}.portrait-label{display:none}h1{font-size:57px;margin:17px 0 13px}.role{font-size:14px}.intro{font-size:13px}.actions{margin-top:22px}.button{padding:13px 14px;font-size:12px}.below{grid-template-columns:1fr;gap:12px;margin-top:12px}.card{padding:23px 21px}.bottom{align-items:flex-start;gap:8px;flex-direction:column}.hero:after{right:-280px;top:-140px}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="nav">
+      <a class="brand" href="#top" aria-label="Vitco Technology home"><img class="brand-logo" src="vitco-vt-logo.svg" alt=""><span>Vitco Technology</span></a>
+      <button class="share-button" id="shareProfile" type="button" aria-label="Share this profile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="19" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m8.7 10.6 6.6-4.2M8.7 13.4l6.6 4.2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Share</span></button>
+    </header>
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <h1>SM<br>Chong.</h1>
+        <p class="role">Founder · Business Consultant · MBA</p>
+        <p class="intro">I lead Vitco Technology in delivering tailored business solutions, with a focus on strategy, marketing and getting meaningful projects moving.</p>
+        <div class="actions">
+          <button class="button primary" id="connectButton" type="button" aria-haspopup="dialog" aria-controls="connectDialog">Let’s connect <span class="arrow">↗</span></button>
+          <button class="button secondary" id="saveContact" type="button">＋ Save contact</button>
+        </div>
+      </div>
+      <div class="portrait-wrap"><div class="portrait"><img src="1760848317651.jpeg" alt="SM Chong"></div></div>
+    </section>
+    <dialog class="contact-dialog" id="connectDialog" aria-labelledby="connectTitle">
+      <div class="dialog-head">
+        <div><h2 id="connectTitle">Choose how to connect</h2><p>Pick the way that works best for you.</p></div>
+        <button class="dialog-close" type="button" aria-label="Close contact options">×</button>
+      </div>
+      <div class="connect-options">
+        <a class="connect-option" href="mailto:sowmeng@vitcotechnology.com?subject=Let%E2%80%99s%20connect"><svg class="email-icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#fbe9ea"/><path d="M4.5 7.25h15v9.5h-15z" fill="none" stroke="#c8323b" stroke-width="1.7" stroke-linejoin="round"/><path d="m5 8 7 5.5L19 8" fill="none" stroke="#c8323b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="connect-copy">Email<small>sowmeng@vitcotechnology.com</small></span><span aria-hidden="true">↗</span></a>
+        <a class="connect-option" href="https://www.linkedin.com/in/smchong-profile/" target="_blank" rel="noreferrer"><svg class="linkedin-icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#0A66C2"/><text x="12" y="17" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="-1">in</text></svg><span class="connect-copy">LinkedIn<small>View SM Chong’s profile</small></span><span aria-hidden="true">↗</span></a>
+      </div>
+    </dialog>
+    <section class="below">
+      <article class="card">
+        <p class="kicker">How I can help</p>
+        <h2>Good ideas, made practical.</h2>
+        <p>Working with teams to clarify direction, strengthen market position and deliver the next step with confidence.</p>
+        <div class="services"><span class="chip">Business consulting</span><span class="chip">Brand marketing</span><span class="chip">Pricing strategy</span><span class="chip">Project management</span></div>
+      </article>
+      <article class="card">
+        <p class="kicker">Keep in touch</p>
+        <h2>Reach out anytime.</h2>
+        <div class="contact-list">
+          <button class="contact-item copy-row" type="button" data-copy="sowmeng@vitcotechnology.com" data-copy-label="Email" aria-label="Copy email address sowmeng@vitcotechnology.com"><svg class="contact-row-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m4.5 6.5 7.5 6 7.5-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><small>Email</small><span class="contact-value">sowmeng@vitcotechnology.com</span><svg class="copy-symbol" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
+          <button class="contact-item copy-row" type="button" data-copy="+65 8833 6368" data-copy-label="Mobile number" aria-label="Copy mobile number +65 8833 6368"><svg class="contact-row-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.8" width="11" height="18.4" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10 17.8h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><small>Mobile</small><span class="contact-value">+65 8833 6368</span><svg class="copy-symbol" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
+          <a class="contact-item" href="https://www.linkedin.com/in/smchong-profile/" target="_blank" rel="noreferrer"><svg class="linkedin-row-icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#0A66C2"/><text x="12" y="17" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="-1">in</text></svg><small>LinkedIn</small><span>View my profile ↗</span></a>
+        </div>
+      </article>
+    </section>
+    <footer class="bottom"><span class="company">VITCO TECHNOLOGY PTE. LTD.</span><span>Singapore · UEN 202100628M</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status">Contact card downloaded</div>
+  <script>
+    document.getElementById("shareProfile").addEventListener("click", async () => {
+      const shareData = {title: "SM Chong — Vitco Technology", text: "Connect with SM Chong", url: window.location.href};
+      try {
+        if (navigator.share) await navigator.share(shareData);
+        else {
+          if (navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(shareData.url);
+          else {
+            const field = document.createElement("textarea"); field.value = shareData.url; field.style.position = "fixed"; field.style.opacity = "0"; document.body.appendChild(field); field.select(); document.execCommand("copy"); field.remove();
+          }
+          const toast = document.getElementById("toast"); toast.textContent = "Profile link copied"; toast.classList.add("show"); setTimeout(() => toast.classList.remove("show"), 1800);
+        }
+      } catch (error) {
+        if (error.name !== "AbortError") { const toast = document.getElementById("toast"); toast.textContent = "Could not share this link"; toast.classList.add("show"); setTimeout(() => toast.classList.remove("show"), 1800); }
+      }
+    });
+    const connectDialog = document.getElementById("connectDialog");
+    document.getElementById("connectButton").addEventListener("click", () => connectDialog.showModal());
+    connectDialog.querySelector(".dialog-close").addEventListener("click", () => connectDialog.close());
+    connectDialog.addEventListener("click", event => {
+      if (event.target === connectDialog) connectDialog.close();
+    });
+    const contact = {
+      name: "SM Chong",
+      title: "Founder · Business Consultant · MBA",
+      org: "Vitco Technology Pte. Ltd.",
+      email: "sowmeng@vitcotechnology.com",
+      phone: "+65 8833 6368",
+      linkedin: "https://www.linkedin.com/in/smchong-profile/"
+    };
+    const esc = value => value.replace(/\\/g, "\\\\").replace(/\n/g, "\\n").replace(/,/g, "\\,").replace(/;/g, "\\;");
+    document.getElementById("saveContact").addEventListener("click", () => {
+      const lines = ["BEGIN:VCARD", "VERSION:3.0", `FN:${esc(contact.name)}`, `N:Chong;SM;;;`, `ORG:${esc(contact.org)}`, `TITLE:${esc(contact.title)}`, `TEL;TYPE=CELL:${contact.phone}`, `EMAIL;TYPE=INTERNET:${contact.email}`, `URL:${contact.linkedin}`, "END:VCARD"];
+      const blob = new Blob([lines.join("\r\n") + "\r\n"], {type: "text/vcard;charset=utf-8"});
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a"); link.href = url; link.download = "SM-Chong.vcf"; document.body.appendChild(link); link.click(); link.remove(); URL.revokeObjectURL(url);
+      const toast = document.getElementById("toast"); toast.classList.add("show"); setTimeout(() => toast.classList.remove("show"), 2200);
+    });
+    document.querySelectorAll(".copy-row").forEach(row => {
+      row.addEventListener("click", async () => {
+        const value = row.dataset.copy;
+        try {
+          if (navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(value);
+          else {
+            const field = document.createElement("textarea"); field.value = value; field.style.position = "fixed"; field.style.opacity = "0"; document.body.appendChild(field); field.select(); document.execCommand("copy"); field.remove();
+          }
+          const toast = document.getElementById("toast"); toast.textContent = `${row.dataset.copyLabel} copied`; toast.classList.add("show"); setTimeout(() => toast.classList.remove("show"), 1600);
+        } catch (error) {
+          const toast = document.getElementById("toast"); toast.textContent = "Could not copy. Please select the text."; toast.classList.add("show"); setTimeout(() => toast.classList.remove("show"), 2200);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
