@@ -71,7 +71,7 @@
   <div class="toast" id="toast" role="status">Contact card downloaded</div>
   <script>
     document.getElementById("shareProfile").addEventListener("click", async () => {
-      const shareData = {title: "SM Chong — Vitco Technology", text: "Connect with SM Chong", url: window.location.href};
+      const shareData = {title: "SM Chong — Vitco Technology", text: "Connect with SM Chong", url: "https://nixonosckar-projects.github.io/sm-chong-card/"};
       try {
         if (navigator.share) await navigator.share(shareData);
         else {
